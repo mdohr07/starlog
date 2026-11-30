@@ -13,7 +13,7 @@ image:
 tags:
   - post
   - journal
-  - projekt
+  - project
 
 mood: "Toasted"
 
